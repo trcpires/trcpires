@@ -1,4 +1,6 @@
-## Hi there 👋
+AI builder creating simple systems for complex workflows.
+
+Automation, agents, growth, and practical software for business execution.
 
 <!--
 **trcpires/trcpires** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
